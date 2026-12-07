@@ -7,7 +7,7 @@
 
 <img src="public/logo.svg" alt="glitchin’ out logo" width="96" height="96">
 
-Glitch-art tool powered by the [Noisemaker](https://noisemaker.app/) shader engine.
+Glitch-art tool powered by the [Noisemaker](https://noisemaker.graphics/) shader engine.
 
 Build a stack of glitch effects over a live camera or an uploaded image.
 Effects include datamosh, pixel sort, scanline error, lens warp, snow, chromatic aberration, and feedback. Each slot has its own intensity slider and a dice button that re-rolls just that effect. GLITCHIFY rebuilds the whole stack at random.
@@ -47,7 +47,7 @@ Open http://localhost:3007 in your browser. Grant camera access when prompted.
 ## Tech Stack
 
 - Vanilla JavaScript (ES modules, no framework)
-- [Noisemaker](https://noisemaker.app/) shader pipeline via CDN
+- [Noisemaker](https://noisemaker.graphics/) shader pipeline via CDN
 - [Handfish](https://handfish.noisefactor.io/) design system
 - Served with `http-server` — no build tools needed
 
